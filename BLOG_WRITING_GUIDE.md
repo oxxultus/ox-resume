@@ -185,7 +185,7 @@ flowchart LR
 assets/blog/redis-cache-flow.png
 ```
 
-게시글에서는 GitHub Pages의 `/resume` 경로가 반영되도록 다음과 같이 작성합니다.
+게시글에서는 GitHub Pages의 `/ox-resume` 경로가 반영되도록 다음과 같이 작성합니다.
 
 ```markdown
 ![Redis 캐시 처리 흐름]({{ '/assets/blog/redis-cache-flow.png' | relative_url }})
@@ -235,7 +235,7 @@ git push origin main
 배포가 완료되면 다음 주소에서 확인합니다.
 
 ```text
-https://oxxultus.github.io/resume/blog/
+https://oxxultus.github.io/ox-resume/blog/
 ```
 
 GitHub Pages 반영에는 보통 1~2분 정도 걸릴 수 있습니다.

@@ -7,6 +7,9 @@
     const historyBackButton = document.querySelector('.post-history-back');
     const shareButton = document.querySelector('[data-share-button]');
     let mermaidApi = null;
+    // Keep the original D1 keys so existing views and likes survive the Pages rename.
+    const analyticsPath = path => path.replace(/^\/ox-resume\/blog\//, '/resume/blog/');
+    const publicPath = path => path.replace(/^\/resume\/blog\//, '/ox-resume/blog/');
     let analyticsViewsByPath = new Map();
     let analyticsLikesByPath = new Map();
 
@@ -64,7 +67,7 @@
 
     historyBackButton?.addEventListener('click', () => {
         if (history.length > 1) history.back();
-        else location.href = historyBackButton.nextElementSibling?.href || '/resume/blog/';
+        else location.href = historyBackButton.nextElementSibling?.href || '/ox-resume/blog/';
     });
 
     shareButton?.addEventListener('click', async () => {
@@ -95,7 +98,7 @@
                 const response = await fetch(`${ANALYTICS_API}/api/view`, {
                     method: 'POST',
                     headers: { 'content-type': 'application/json' },
-                    body: JSON.stringify({ path: location.pathname, title: document.querySelector('.article-header h1')?.textContent.trim() })
+                    body: JSON.stringify({ path: analyticsPath(location.pathname), title: document.querySelector('.article-header h1')?.textContent.trim() })
                 });
                 if (!response.ok) throw new Error('View request failed');
                 const data = await response.json();
@@ -115,7 +118,7 @@
                         const likeResponse = await fetch(`${ANALYTICS_API}/api/like`, {
                             method: 'POST',
                             headers: { 'content-type': 'application/json' },
-                            body: JSON.stringify({ path: location.pathname })
+                            body: JSON.stringify({ path: analyticsPath(location.pathname) })
                         });
                         if (!likeResponse.ok) throw new Error('Like request failed');
                         const likeData = await likeResponse.json();
@@ -137,8 +140,8 @@
             document.querySelector('[data-today-visitors]').textContent = formatNumber(data.todayVisitors);
             document.querySelector('[data-total-views]').textContent = formatNumber(data.totalViews);
 
-            analyticsViewsByPath = new Map(data.posts.map(post => [post.path, post.views]));
-            analyticsLikesByPath = new Map(data.posts.map(post => [post.path, post.likes]));
+            analyticsViewsByPath = new Map(data.posts.map(post => [publicPath(post.path), post.views]));
+            analyticsLikesByPath = new Map(data.posts.map(post => [publicPath(post.path), post.likes]));
             document.querySelectorAll('[data-post-path]').forEach(card => {
                 const view = card.querySelector('[data-card-views]');
                 const like = card.querySelector('[data-card-likes]');

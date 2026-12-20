@@ -1,7 +1,7 @@
 title: Oxxultus.Dev
 description: 김영진의 백엔드 개발 포트폴리오와 학습 기록
 url: "https://oxxultus.github.io"
-baseurl: "/resume"
+baseurl: "/ox-resume"
 lang: ko-KR
 timezone: Asia/Seoul
 permalink: /blog/:year/:month/:day/:title/

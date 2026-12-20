@@ -1,5 +1,5 @@
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
-const POST_MANIFEST_URL = 'https://oxxultus.github.io/resume/blog/posts.json';
+const POST_MANIFEST_URL = 'https://oxxultus.github.io/ox-resume/blog/posts.json';
 
 function corsHeaders(request, env) {
     const origin = request.headers.get('origin');
@@ -22,7 +22,7 @@ function json(request, env, data, status = 200) {
 
 function normalizePath(value) {
     if (typeof value !== 'string') return null;
-    const path = value.trim().split(/[?#]/)[0];
+    const path = value.trim().split(/[?#]/)[0].replace(/^\/ox-resume\/blog\//, '/resume/blog/');
     if (!path.startsWith('/resume/blog/') || path.length > 240) return null;
     return path.endsWith('/') ? path : `${path}/`;
 }
@@ -164,6 +164,7 @@ async function syncCurrentPosts(env) {
     if (!Array.isArray(manifest.posts)) throw new Error('Invalid post manifest');
 
     const currentPaths = new Set(manifest.posts.map(post => normalizePath(post.path)).filter(Boolean));
+    if (!currentPaths.size) throw new Error('No recognized blog paths in manifest');
     const stored = await env.DB.prepare('SELECT path FROM posts').all();
     const stalePaths = stored.results.map(post => post.path).filter(path => !currentPaths.has(path));
     if (!stalePaths.length) return { deleted: 0 };
