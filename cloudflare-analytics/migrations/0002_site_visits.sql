@@ -1,4 +1,0 @@
-CREATE TABLE IF NOT EXISTS daily_site_visits (
-    day TEXT PRIMARY KEY,
-    visits INTEGER NOT NULL DEFAULT 0
-);

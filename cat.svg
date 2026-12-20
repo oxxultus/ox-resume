@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" fill="none" stroke="#242827" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+ <path fill="#94dec3" d="M198 117C259 127 266 68 238 65C219 63 217 82 230 85C248 88 225 107 203 100Z"/>
+ <path fill="#b3ebd6" d="M73 119C55 65 118 35 168 53C198 63 216 96 208 119Z"/>
+ <path fill="#fcfffe" d="M54 81L56 42Q57 36 62 40L85 57Q101 53 119 58L143 41Q149 37 148 45L146 82C165 131 37 133 54 81Z"/>
+ <path d="M73 84Q79 91 86 84M112 84Q119 91 125 84M94 95Q99 100 104 95M59 92L44 89M59 98L44 101M138 92L153 89M138 98L153 101M161 52L155 67M177 58L170 72M191 68L184 80"/>
+ <rect x="39" y="116" width="183" height="34" rx="9" fill="white"/>
+ <rect x="39" y="150" width="183" height="34" rx="9" fill="#dde6e2"/>
+ <path d="M56 133H121M56 167H121" stroke-width="5"/>
+ <path stroke="#9eb3a9" stroke-width="8" d="M175 133h.1m13 0h.1M175 167h.1m13 0h.1"/>
+ <path stroke="#10a37f" stroke-width="8" d="M201 133h.1M201 167h.1"/>
+ <path fill="white" d="M72 112C57 135 96 135 90 114M111 114C105 135 144 135 129 112"/>
+ <path stroke="#10a37f" d="M20 56H36M28 48V64M220 30H242M231 19V41M243 148H257M250 141V155"/>
+</svg>

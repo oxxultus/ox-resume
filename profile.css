@@ -1,0 +1,82 @@
+/* README palette and masthead */
+body {
+    --bg: #fff; --surface: #fff; --surface-soft: #f3f5f4;
+    --text: #202123; --muted: #656867; --faint: #6b716f; --line: #e4e6e5;
+    --dot: #d4e1dc; --accent: #087f63; --mint: #e3f4ed;
+    --page: min(100% - clamp(36px, 8vw, 104px), 1040px);
+    color-scheme: light;
+    background: var(--bg); color: var(--text); margin: 0;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    letter-spacing: -.018em; word-break: keep-all; overflow-wrap: anywhere;
+}
+body.dark-theme {
+    color-scheme: dark;
+    --bg: #171819; --surface: #1e2021; --surface-soft: #242627;
+    --text: #f5f5f5; --muted: #b6bab8; --faint: #a3aba8; --line: #343738;
+    --dot: #42514b; --accent: #65d5b5; --mint: #1d3930;
+}
+* { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: var(--mint); color: var(--text); }
+.ox-bar {
+    width: var(--page); height: 82px; margin: auto; display: flex;
+    gap: clamp(18px, 3vw, 32px); align-items: center;
+}
+.ox-brand { font-size: 23px; letter-spacing: -.055em; font-weight: 700; margin-right: auto; }
+.ox-brand span { color: var(--accent); }
+.ox-links { display: flex; gap: inherit; font-size: 15px; color: var(--muted); font-weight: 500; }
+.ox-links a { padding: 10px 0; }
+.ox-links i { font-size: 10px; vertical-align: 2px; }
+.ox-links [aria-current] { color: var(--text); font-weight: 650; }
+.ox-links a:hover, .ox-brand:hover { color: var(--accent); }
+.ox-theme {
+    border: none; border-radius: 50%; height: 40px; width: 40px;
+    background: var(--surface-soft); font-size: 16px; display: grid; place-items: center;
+}
+.ox-theme:hover { color: var(--accent); background: var(--mint); }
+.ox-cover {
+    position: relative; isolation: isolate; overflow: hidden; width: var(--page);
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 0 auto; padding: 0 6%; padding-inline: min(5vw, 58px);
+    min-height: clamp(204px, 24vw, 272px); border-radius: 24px; background: var(--surface-soft);
+}
+.ox-cover::before {
+    content: ""; position: absolute; z-index: -1; inset: 0 0 0 38%;
+    background: radial-gradient(circle, var(--dot) 1.6px, transparent 1.9px) center / 19px 19px;
+    mask-image: linear-gradient(90deg, transparent, #000 38%);
+}
+.ox-cover h1 { font-size: clamp(54px, 7.6vw, 88px); line-height: 1.08; font-weight: 650; letter-spacing: -.056em; margin: 0; }
+.ox-cover p { margin: 12px 0 0 2px; font-size: clamp(18px, 2.3vw, 26px); line-height: 1.4; color: var(--muted); }
+.ox-cover p::after { content: ""; display: inline-block; width: .56em; height: 3px; background: #10a37f; margin-left: .32em; }
+.ox-cover img { width: 33%; height: auto; margin-right: 1%; }
+.ox-foot {
+    border-top: 1px solid var(--line); width: var(--page); margin: 0 auto; padding: 26px 0 40px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; color: var(--muted); font-size: 14px;
+}
+.ox-foot span { margin-right: auto; }
+.ox-foot a:hover { color: var(--accent); }
+@media (max-width: 630px) {
+    .ox-bar { height: 68px; gap: 15px; }
+    .ox-brand { font-size: 19px; }
+    .ox-links { font-size: 13px; }
+    .ox-links i { display: none; }
+    .ox-theme { width: 34px; height: 34px; font-size: 14px; }
+    .ox-cover { min-height: clamp(140px, 36vw, 196px); border-radius: 17px; padding-inline: 5vw 3vw; }
+    .ox-cover h1 { font-size: clamp(32px, 9.6vw, 54px); }
+    .ox-cover p { font-size: clamp(14px, 3.7vw, 19px); margin: 7px 0 0 1px; }
+    .ox-cover img { width: 40%; margin-right: 0; }
+    .ox-cover::before { inset-inline-start: 42%; background-size: 13px 13px; }
+    .ox-foot { gap: 8px 15px; font-size: 13px; }
+}
+@media (max-width: 360px) {
+    .ox-bar { gap: 10px; }
+    .ox-links { font-size: 12px; }
+    .ox-brand { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}

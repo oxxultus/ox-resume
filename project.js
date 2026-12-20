@@ -7,13 +7,16 @@
 
     function applyTheme(theme) {
         document.body.classList.toggle("dark-theme", theme === "dark");
-        localStorage.setItem("theme", theme);
         themeToggle.innerHTML = `<i class="fas fa-${theme === "dark" ? "sun" : "moon"}"></i>`;
         themeToggle.setAttribute("aria-label", theme === "dark" ? "라이트 모드로 전환" : "다크 모드로 전환");
     }
 
     applyTheme(initialTheme);
-    themeToggle.addEventListener("click", () => applyTheme(document.body.classList.contains("dark-theme") ? "light" : "dark"));
+    themeToggle.addEventListener("click", () => {
+        const next = document.body.classList.contains("dark-theme") ? "light" : "dark";
+        localStorage.setItem("theme", next);
+        applyTheme(next);
+    });
 
     const projectId = params.get("id") || Object.keys(projectData)[0];
     const data = projectData[projectId];

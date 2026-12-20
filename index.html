@@ -4,122 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="W1WJcnGE_eHJlF3mXbakBdiuYBaxIo4DVz8Svr8Puhg">
-    <title>Portfolio | Oxxultus.Dev</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
-    <!-- Google Fonts: Outfit, Noto Sans KR -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
+    <title>김영진 · Oxxultus Portfolio</title>
+    <meta name="description" content="김영진의 개발 포트폴리오. Java와 Spring 기반의 서비스 설계, 이벤트 처리, 개발 환경 자동화와 개인 앱을 소개합니다.">
+    <link rel="canonical" href="https://oxxultus.github.io/ox-resume/">
+    <link rel="icon" href="favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Main Style Sheet -->
-    <link rel="stylesheet" href="style.css?v=20260910-5">
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="style.css?v=20261220">
 </head>
-<body class="light-theme">
-    <!-- Scroll Progress Indicator -->
-    <div id="scroll-indicator"></div>
-
-    <!-- Left Sidebar / Navigation -->
-    <header data-resizable-sidebar>
-        <div class="header-container">
-            <a href="#" class="logo">Oxxultus <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
-            <nav class="nav-menu">
-                <span class="nav-group-label">Profile</span>
-                <a href="#hero" class="nav-link active"><i class="far fa-pen-to-square"></i><span>Home</span></a>
-                <a href="#about" class="nav-link"><i class="far fa-user"></i><span>About</span></a>
-                <a href="#skills" class="nav-link"><i class="fas fa-sliders"></i><span>Skills</span></a>
-                <a href="#certifications" class="nav-link"><i class="far fa-circle-check"></i><span>Certifications</span></a>
-                <a href="#career" class="nav-link"><i class="far fa-clock"></i><span>Career</span></a>
-                <span class="nav-group-label">Work</span>
-                <a href="#projects" class="nav-link portfolio-nav-toggle" aria-expanded="false" aria-controls="sidebar-project-nav">
-                    <i class="far fa-folder"></i><span>Portfolio</span><i class="fas fa-chevron-right portfolio-toggle-icon" aria-hidden="true"></i>
-                </a>
-                <div class="sidebar-project-nav" id="sidebar-project-nav" hidden></div>
-                <a href="#contact" class="nav-link"><i class="far fa-paper-plane"></i><span>Contact</span></a>
-                <span class="nav-group-label">Writing</span>
-                <a href="blog/" class="nav-link"><i class="far fa-file-lines"></i><span>Blog</span></a>
-            </nav>
-            <div class="header-actions">
-                <button id="theme-toggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon theme-icon-dark"></i>
-                    <i class="fas fa-sun theme-icon-light"></i>
-                </button>
-                <button class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </div>
-            <div class="sidebar-profile">
-                <img src="avatar.png?v=2" alt="김영진 프로필 사진">
-                <div>
-                    <strong>김영진</strong>
-                    <span>Backend developer</span>
-                </div>
-            </div>
-        </div>
-        <div class="sidebar-resizer" data-sidebar-resizer role="separator" tabindex="0" aria-label="사이드바 폭 조절" aria-orientation="vertical" aria-valuemin="220" aria-valuemax="380" aria-valuenow="244"></div>
-    </header>
-
-    <div class="workspace-topbar" aria-label="현재 페이지">
-        <span><i class="far fa-folder" aria-hidden="true"></i> 이력서 사이트</span>
-        <span class="workspace-context">김영진 · Backend Developer</span>
+<body id="hero">
+<script>if ((localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark") document.body.classList.add("dark-theme");</script>
+<header class="ox-bar">
+    <a class="ox-brand" href="#hero">Oxxultus<span>.</span></a>
+    <nav class="ox-links" aria-label="사이트">
+        <a href="#hero" aria-current="page">Portfolio</a>
+        <a href="https://oxxultus.github.io/ox-blog/">Blog</a>
+        <a href="https://oxxultus.github.io/ox-apps/">Apps <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </nav>
+    <button class="ox-theme" id="theme-toggle" aria-label="다크 모드로 전환"><i class="fas fa-moon"></i></button>
+</header>
+<main>
+    <div class="ox-cover">
+        <div><h1>Oxxultus</h1><p>Developer</p></div>
+        <img src="cat.svg" alt="" width="280" height="210">
     </div>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="hero-bg-gradients">
-            <div class="gradient-1"></div>
-            <div class="gradient-2"></div>
+    <div class="introduction">
+        <div class="identity">
+            <strong>김영진</strong>
+            <a href="https://github.com/oxxultus">@oxxultus</a>
+            <svg viewBox="0 0 78 18" width="78" height="18" aria-hidden="true">
+                <path id="heart" fill="currentColor" d="M9 16.4 1.8 9.2C-3 4.1 4-2.1 9 3 14-2.1 21 4.1 16.2 9.2Z"/>
+                <use href="#heart" x="30" opacity=".7"/><use href="#heart" x="60" opacity=".4"/>
+            </svg>
+            <a href="#certifications">정보처리기사 · 리눅스마스터 1급</a>
         </div>
-        <div class="container hero-container">
-            <div class="hero-content">
-                <div class="hero-mark" aria-hidden="true"><i class="far fa-message"></i></div>
-                <h1>김영진의 포트폴리오에서<br>무엇을 살펴볼까요?</h1>
-                <p class="hero-subtitle">팀이 기능 개발에 집중할 수 있는 기반을 만드는 백엔드 개발자입니다.</p>
-                <p class="hero-description">
-                    Java와 Spring을 기반으로 서비스 구조와 공통 기능을 설계합니다. 반복 작업은 자동화하고, 구현한 기능은 코드와 테스트로 검증하며, 팀원이 빠르게 활용할 수 있도록 문서로 남깁니다.
-                </p>
-                <div class="hero-cta">
-                    <a href="#about" class="btn btn-secondary">나를 소개합니다</a>
-                    <a href="#skills" class="btn btn-secondary">기술 스택</a>
-                    <a href="#projects" class="btn btn-secondary">포트폴리오</a>
-                    <a href="blog/" class="btn btn-secondary">블로그</a>
-                    <a href="#contact" class="btn btn-primary">연락하기</a>
-                </div>
-                <div class="hero-socials">
-                    <a href="https://github.com/oxxultus" target="_blank" title="GitHub"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="mailto:oxxultus@gmail.com" title="Email"><i class="fas fa-envelope"></i> Email</a>
-                </div>
-            </div>
-            <div class="hero-image-wrapper">
-                <div class="image-border-glow"></div>
-                <div class="hero-image-container">
-                    <img src="avatar.png?v=2" alt="김영진 프로필 사진" class="profile-img">
-                </div>
-            </div>
+        <div class="bio">
+            <h2>Java와 Spring으로 서비스를 만듭니다.</h2>
+            <p>팀이 함께 쓰는 이벤트 처리 모듈을 설계하고, 개발 환경과 배포 과정을 자동화합니다. 직접 겪은 장애와 해결 과정은 <a href="https://oxxultus.github.io/ox-blog/">블로그</a>에 기록합니다.</p>
+            <nav aria-label="포트폴리오 바로가기">
+                <a href="#projects">프로젝트</a><a href="#about">소개</a><a href="#skills">기술 스택</a><a href="#career">교육</a><a href="#contact">연락처</a>
+            </nav>
+        </div>
+    </div>
+    <section id="apps">
+        <div class="section-row">
+            <h2>Apps</h2>
+            <a href="https://oxxultus.github.io/ox-apps/">전체 보기 <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+        <div class="app-links">
+            <a href="https://oxxultus.github.io/ox-apps/bettermac/">
+                <img src="images/bettermac.png" width="64" height="64" alt="">
+                <div><h3>BetterMac</h3><p>Mac 배터리 충전 관리와 팬 속도 제어</p></div>
+            </a>
+            <a href="https://oxxultus.github.io/ox-apps/moyeoul/">
+                <img src="images/moyeoul.png" width="64" height="64" alt="">
+                <div><h3>Moyeoul</h3><p>농장을 가꾸고 마을을 탐험하는 게임</p></div>
+            </a>
         </div>
     </section>
-
-    <!-- About Me Section -->
-    <section id="about" class="about-section scroll-reveal">
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <article>
+                <a class="project-detail-trigger" data-project-id="lastdish" data-project-title="LastDish" href="project.html?id=lastdish">
+                    <img src="images/lastdish.png" width="64" height="64" alt="">
+                    <div>
+                        <h3>LastDish</h3>
+                        <p>마감 할인 상품을 주문하고 픽업하는 지역 커머스 서비스</p>
+                        <small>Kafka 이벤트 유실·중복 방지, Kubernetes 배포 자동화</small>
+                    </div>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </article>
+            <article>
+                <a class="project-detail-trigger" data-project-id="velo" data-project-title="Velo" href="project.html?id=velo">
+                    <img src="images/velo.png" width="64" height="64" alt="">
+                    <div>
+                        <h3>Velo</h3>
+                        <p>자연어로 요청한 코드를 생성하고 실행하는 AI 플랫폼</p>
+                        <small>메인 API 구현, 디스크 I/O 최적화, WebSocket 로그 스트리밍</small>
+                    </div>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </article>
+            <article>
+                <a href="https://oxxultus.github.io/ox-apps/eventdock/">
+                    <img src="images/eventdock.png" width="64" height="64" alt="">
+                    <div>
+                        <h3>EventDock</h3>
+                        <p>재전송 과정에서 중복 처리를 방지하는 이벤트 모듈</p>
+                        <small>Outbox 패턴으로 업무 데이터와 이벤트를 함께 저장</small>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+            </article>
+        </div>
+    </section>
+    <section id="about" class="about-section">
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-grid">
-                <div class="about-card glass">
-                    <div class="card-icon"><i class="far fa-window-restore"></i></div>
+                <div class="about-card">
+
                     <h3>개발 기반과 자동화</h3>
-                    <p>6명이 함께한 라스트디시 프로젝트에서 전체 아키텍처와 인프라·개발환경을 관리했습니다. 전체 서비스 실행, 특정 서비스 재빌드, 데이터 저장소 초기화, 인증 키 생성 등 반복 작업을 5개의 쉘 스크립트로 자동화하고 실행 방법을 문서화해, 팀원이 환경 문제보다 기능 개발에 집중할 수 있는 기반을 만들었습니다.</p>
+                    <p>6명이 함께한 LastDish에서 아키텍처와 인프라를 맡았습니다. 서비스 실행과 재빌드, 저장소 초기화, 인증 키 생성 등 반복 작업을 셸 스크립트 5개로 자동화하고 팀을 위한 실행 가이드를 작성했습니다.</p>
                 </div>
-                <div class="about-card glass">
-                    <div class="card-icon"><i class="far fa-object-group"></i></div>
+                <div class="about-card">
+
                     <h3>공통 구조와 검증</h3>
-                    <p>이벤트 처리와 Outbox 기반 구조 등 여러 팀원이 함께 사용하는 공통모듈을 구현했습니다. 사용 방법, 처리 흐름, 적용 예시를 함께 문서화해 팀원이 빠르게 이해하고 적용할 수 있도록 했습니다. 설계 검토와 테스트 보완에는 AI를 활용하되 결과를 그대로 수용하지 않고, 실제 코드와 테스트를 기준으로 검증합니다.</p>
+                    <p>주문과 결제 등 여러 서비스에서 쓰는 Outbox 기반 이벤트 모듈을 구현했습니다. 팀원이 각 도메인에 적용할 수 있도록 처리 흐름과 예제 코드를 문서화하고, AI를 활용해 검토한 설계와 테스트는 실제 코드로 검증합니다.</p>
                 </div>
             </div>
 
             <!-- Stats Showcase -->
-            <div class="stats-container glass">
+            <div class="stats-container">
                 <div class="stat-item">
-                    <span class="stat-number">2+</span>
+                    <span class="stat-number">2</span>
                     <span class="stat-label">Major Team Projects</span>
                 </div>
                 <div class="stat-item">
@@ -135,13 +135,13 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills-section scroll-reveal">
+    <section id="skills" class="skills-section">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title">Tech Stack</h2>
             <div class="skills-grid">
                 <!-- Skill Category: Backend -->
-                <div class="skills-category glass">
-                    <h3><i class="far fa-window-maximize"></i> Backend (Core)</h3>
+                <div class="skills-category">
+                    <h3>Backend</h3>
                     <div class="skill-badges-container">
                         <div class="badge-item">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
@@ -171,8 +171,8 @@
                 </div>
 
                 <!-- Skill Category: Database & Cache -->
-                <div class="skills-category glass">
-                    <h3><i class="far fa-hard-drive"></i> Database & Cache</h3>
+                <div class="skills-category">
+                    <h3>Database & Cache</h3>
                     <div class="skill-badges-container">
                         <div class="badge-item">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle">
@@ -190,8 +190,8 @@
                 </div>
 
                 <!-- Skill Category: Infrastructure -->
-                <div class="skills-category glass">
-                    <h3><i class="far fa-folder-open"></i> Infrastructure</h3>
+                <div class="skills-category">
+                    <h3>Infrastructure</h3>
                     <div class="skill-badges-container">
                         <div class="badge-item">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx">
@@ -213,8 +213,8 @@
                 </div>
 
                 <!-- Skill Category: Monitoring & Observability -->
-                <div class="skills-category glass">
-                    <h3><i class="far fa-chart-bar"></i> Monitoring & Observability</h3>
+                <div class="skills-category">
+                    <h3>Monitoring & Observability</h3>
                     <div class="skill-badges-container">
                         <div class="badge-item"><img src="images/skills/prometheus.svg" alt="Prometheus"><span class="badge-title">Prometheus</span></div>
                         <div class="badge-item"><img src="images/skills/loki.svg" alt="Loki"><span class="badge-title">Loki</span></div>
@@ -227,10 +227,10 @@
     </section>
 
     <!-- Certifications Section -->
-    <section id="certifications" class="certifications-section scroll-reveal">
+    <section id="certifications" class="certifications-section">
         <div class="container">
-            <h2 class="section-title">Certifications</h2>
-            <div class="certification-panel glass">
+            <h2 class="section-title">Certifications &amp; Awards</h2>
+            <div class="certification-panel">
                 <div class="certifications-list">
                         <div class="cert-item">
                             <div class="cert-title-group">
@@ -263,15 +263,10 @@
     </section>
 
     <!-- Career Section -->
-    <section id="career" class="career-section scroll-reveal">
+    <section id="career" class="career-section">
         <div class="container">
-            <h2 class="section-title">Career</h2>
+            <h2 class="section-title">Education</h2>
             <div class="career-layout">
-                <div class="career-intro">
-                    <div class="career-status"><i class="fas fa-circle" aria-hidden="true"></i> 교육 수료</div>
-                    <h3>서비스 운영을 고려한 백엔드 설계와 문제 해결 경험을 쌓았습니다.</h3>
-                    <p>Java와 Spring 기반 MSA 프로젝트에서 공통 이벤트 모듈과 인프라를 설계하고, 팀이 도메인 개발에 집중할 수 있는 환경을 구축했습니다.</p>
-                </div>
                 <div class="career-timeline">
                     <article class="career-item">
                         <time class="career-period" datetime="2026-07">2026.07 — 2026.09</time>
@@ -286,44 +281,26 @@
         </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section id="projects" class="projects-section scroll-reveal">
-        <div class="container">
-            <h2 class="section-title">Portfolio</h2>
-            
-            <!-- Filters -->
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="team">Team Projects</button>
-                <button class="filter-btn" data-filter="personal">Personal Projects</button>
-            </div>
-
-            <!-- Project Cards Grid (동적 렌더링) -->
-            <div class="projects-grid" id="projects-grid"></div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section scroll-reveal">
+    <section id="contact">
         <div class="container">
             <h2 class="section-title">Contact</h2>
             <div class="contact-grid">
-                <div class="contact-info glass">
+                <div class="contact-info">
                     <h3>연락처 정보</h3>
-                    <p>반복적인 비효율을 없애고, 확장 가능한 안정된 인프라를 지향하는 김영진입니다. 함께 문제를 해결하고 성장할 팀을 기다리고 있습니다.</p>
+                    <p>프로젝트나 협업에 관한 이야기를 기다립니다. 아래 주소로 이메일을 보내 주세요.</p>
                     <div class="contact-details">
                         <div class="contact-detail-item">
                             <i class="far fa-envelope"></i>
                             <div>
                                 <span>이메일</span>
-                                <strong>oxxultus@gmail.com</strong>
+                                <a href="mailto:oxxultus@gmail.com">oxxultus@gmail.com</a>
                             </div>
                         </div>
                         <div class="contact-detail-item">
                             <i class="fab fa-github"></i>
                             <div>
                                 <span>깃허브</span>
-                                <strong>github.com/oxxultus</strong>
+                                <a href="https://github.com/oxxultus">github.com/oxxultus</a>
                             </div>
                         </div>
                         <div class="contact-detail-item">
@@ -335,7 +312,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="contact-form-container glass">
+                <div class="contact-form-container">
                     <form id="contact-form">
                         <div class="form-group">
                             <label for="name">이름 / 회사명</label>
@@ -349,35 +326,18 @@
                             <label for="message">메시지</label>
                             <textarea id="message" rows="5" placeholder="프로젝트 제안 또는 함께 일하고 싶은 내용에 대해 편하게 남겨주세요." required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">메시지 보내기</button>
+                        <button type="submit" class="btn btn-primary btn-block">메일 작성하기</button>
                     </form>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Kim Yeongjin. All Rights Reserved.</p>
-            <p class="footer-sub">Built with care and Vanilla CSS.</p>
-        </div>
-    </footer>
-
-    <!-- Details Modals -->
-    <div id="project-modal" class="modal">
-        <div class="modal-content glass">
-            <div class="modal-title-row" id="modal-header-row">
-                <h3 class="modal-title" id="modal-header-title"></h3>
-                <div id="modal-header-actions"></div>
-                <button class="close-modal" id="modal-close-btn"><i class="fas fa-times"></i> 닫기</button>
-            </div>
-            <div id="modal-body-content">
-                <!-- Dynamic Content Will Be Injected Here via JS -->
-            </div>
-        </div>
-    </div>
-
+</main>
+<footer class="ox-foot">
+    <span>© 김영진</span>
+    <a href="https://github.com/oxxultus">GitHub</a>
+    <a href="mailto:oxxultus@gmail.com">Email</a>
+</footer>
     <!-- Hidden Print Resume Container -->
     <div id="print-resume">
         <div class="print-header">
@@ -519,11 +479,6 @@
         <iframe id="project-dialog-frame" title="프로젝트 상세"></iframe>
     </dialog>
 
-    <!-- html2pdf Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-    <!-- Script File -->
-    <script src="projects-data.js?v=20260910-2"></script>
-    <script src="sidebar-resize.js?v=20260907-3"></script>
-    <script src="script.js?v=20260910-5"></script>
+    <script src="script.js?v=20261220"></script>
 </body>
 </html>
