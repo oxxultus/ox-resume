@@ -23,7 +23,7 @@ main > section p { color: var(--muted); }
 .app-links, .about-grid, .contact-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 48px; margin-top: 26px; }
 .app-links a, .project-list a { display: flex; align-items: center; gap: 22px; }
 .app-links img, .project-list img { flex: none; border-radius: 22%; }
-.app-links img[src="images/bettermac.png"] { transform: scale(1.24); }
+.app-links img[src="images/bettermac.png"] { transform: translateY(4.1%) scale(1.24); clip-path: inset(6.5% 9.7% 12.9% round 18%); }
 .app-links a:hover h3, .project-list a:hover h3, .project-list a:hover i { color: var(--accent); }
 .app-links p, .project-list p { font-size: 16px; line-height: 1.6; margin-top: 2px; }
 .project-list { margin-top: 8px; }
